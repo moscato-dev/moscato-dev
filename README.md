@@ -1,3 +1,4 @@
+[profile-README.md](https://github.com/user-attachments/files/36873152/profile-README.md)
 [profile-README.md](https://github.com/user-attachments/files/36873075/profile-README.md)
 <h1>Hi, I'm Giovanni! <br/><a href="https://www.linkedin.com/in/giomos/">Aspiring IT Professional</a>
 
@@ -10,7 +11,7 @@
 
 | Lab | What it covers |
 |---|---|
-| [Creating and Managing Azure Resources](https://github.com/moscato-dev/moscato-dev/labs/azure-storage-lab.md) | Azure Portal, resource groups, storage accounts, file management, cost checks |
+| [Creating and Managing Azure Resources](https://github.com/moscato-dev/moscato-dev/blob/main/labs/azure-storage-lab.md) | Azure Portal, resource groups, storage accounts, file management, cost checks |
 
 <h2>📄 Certifications</h2>
 
@@ -39,3 +40,4 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
