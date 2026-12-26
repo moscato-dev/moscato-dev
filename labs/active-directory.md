@@ -17,7 +17,7 @@ It was smooth sailing until I got a prompt stating the firewall was blocking rou
 <ol>
   <li>Download and Install ORACLE Virtualbox.</li>
   <li>Download Windows 10 and Windows Server 2019 ISOs.</li>
-  <img src="/images/iso_download.png" alt="Alt Text">
+  [Download](images/iso_download.png)
   <li>Create a VM which will be the Domain Controller, which will host Active Directory.</li>
   <li>Give the VM two network adapters. One will be used to connect to the outside internet. The other will be used to connect to the VirtualBox private network (the network the clients will connect to).</li>
   <li>Install Windows Server 2019 on the VM.</li>
