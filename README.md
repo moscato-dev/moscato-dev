@@ -1,9 +1,16 @@
+[profile-README.md](https://github.com/user-attachments/files/36873075/profile-README.md)
 <h1>Hi, I'm Giovanni! <br/><a href="https://www.linkedin.com/in/giomos/">Aspiring IT Professional</a>
 
 <h2>👨‍💻 IT Support Projects:</h2>
 
 - [Active Directory Home Lab](https://github.com/moscato-dev/active-directory-homelab/tree/main)
 - [Recipe Book Website](https://moscato-dev.github.io/odin-recipes/)
+
+## Labs
+
+| Lab | What it covers |
+|---|---|
+| [Creating and Managing Azure Resources](https://github.com/YOUR-USERNAME/YOUR-USERNAME/blob/main/labs/azure-storage-lab.md) | Azure Portal, resource groups, storage accounts, file management, cost checks |
 
 <h2>📄 Certifications</h2>
 
