@@ -1,5 +1,3 @@
-[profile-README.md](https://github.com/user-attachments/files/36873152/profile-README.md)
-[profile-README.md](https://github.com/user-attachments/files/36873075/profile-README.md)
 <h1>Hi, I'm Giovanni! <br/><a href="https://www.linkedin.com/in/giomos/">Aspiring IT Professional</a>
 
 <h2>👨‍💻 IT Support Projects:</h2>
