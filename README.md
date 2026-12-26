@@ -10,7 +10,7 @@
 
 | Lab | What it covers |
 |---|---|
-| [Creating and Managing Azure Resources](https://github.com/moscato-dev/labs/azure-storage-lab.md) | Azure Portal, resource groups, storage accounts, file management, cost checks |
+| [Creating and Managing Azure Resources](https://github.com/moscato-dev/moscato-dev/labs/azure-storage-lab.md) | Azure Portal, resource groups, storage accounts, file management, cost checks |
 
 <h2>📄 Certifications</h2>
 
